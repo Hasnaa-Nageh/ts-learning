@@ -1,9 +1,5 @@
 # TypeScript Study Notes
 
-Personal recap notes — Stages 1 to 9. For use with Node.js/Express/Mongoose/Zod projects, written using ESM (`import`/`export`, `"module": "NodeNext"`).
-
----
-
 ## Stage 1 — Why TypeScript / Setup
 
 - TypeScript checks types **while writing code**, not just at runtime. Compiles down to plain JS in the end.
