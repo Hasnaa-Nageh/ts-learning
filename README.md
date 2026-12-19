@@ -295,13 +295,3 @@ app.post("/products", (req: Request, res: Response) => {
 ```
 
 ---
-
-## Stage 10 — Final Project (in progress)
-
-Plan: convert the **clinic-system** project (Node/Express/Mongoose/Zod) to TypeScript module by module, starting with the smallest module, rather than all at once.
-
-Steps:
-1. Set up TS inside clinic-system (tsconfig, package.json, ESM) alongside existing JS.
-2. Convert one module fully (model → types, routes → typed Request/Response, Zod schemas → `z.infer`).
-3. Confirm it runs correctly before moving to the next module.
-4. Repeat for remaining modules.
